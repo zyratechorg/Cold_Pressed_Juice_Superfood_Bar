@@ -52,7 +52,7 @@
   <!-- Header Navbar -->
   <header>
     <nav class="navbar navbar-expand-xl navbar-custom">
-      <div class="container">
+      <div class="container-fluid px-4 px-md-5">
         <!-- Logo -->
         <a class="navbar-brand navbar-brand-custom" href="index.html">
           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -74,7 +74,7 @@
               </ul>
             </li>
             <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
-            <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Shop</a></li>
             <li class="nav-item"><a class="nav-link nav-link-custom" href="menu.html">Menu</a></li>
             <li class="nav-item"><a class="nav-link nav-link-custom" href="service-details.html">Programs</a></li>
             <li class="nav-item"><a class="nav-link nav-link-custom" href="blog.html">Blog</a></li>
@@ -99,9 +99,14 @@
             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="font-size: 10px; display: none;">0</span>
           </button>
 
-          <!-- Profile Link -->
-          <a href="login.html" class="toggle-icon-btn d-none d-xl-inline-flex" aria-label="Account Login">
-            <i class="bi bi-person"></i>
+          <!-- Sign Up Secondary CTA -->
+          <a href="register.html" class="btn btn-brand-outline text-nowrap flex-shrink-0 py-2 px-3 ms-2 d-none d-xl-inline-flex align-items-center justify-content-center" style="font-size: 13px; font-weight: 600; border-radius: 50px; padding: 6px 16px !important; height: 38px; white-space: nowrap;">
+            Sign Up
+          </a>
+
+          <!-- Purchase Primary CTA -->
+          <a href="services.html" class="btn btn-brand text-nowrap flex-shrink-0 py-2 px-3 ms-2 d-none d-xl-inline-flex align-items-center justify-content-center" style="font-size: 13px; font-weight: 600; border-radius: 50px; padding: 6px 16px !important; height: 38px; color: #ffffff; white-space: nowrap;">
+            Purchase
           </a>
 
           <!-- Hamburger Button (Mobile Only) -->
@@ -129,24 +134,25 @@
           </ul>
         </li>
         <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
-        <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Shop</a></li>
         <li class="nav-item"><a class="nav-link nav-link-custom" href="menu.html">Menu</a></li>
         <li class="nav-item"><a class="nav-link nav-link-custom" href="service-details.html">Programs</a></li>
         <li class="nav-item"><a class="nav-link nav-link-custom" href="blog.html">Blog</a></li>
         <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
       </ul>
-      <div class="d-flex justify-content-center gap-4 pt-4 border-top mt-auto mb-4">
-        <button class="toggle-icon-btn theme-toggle-btn" aria-label="Toggle Theme">
-          <i class="bi bi-moon-stars"></i>
-        </button>
-        <button class="toggle-icon-btn rtl-toggle-btn" style="font-size: 13px; font-weight: 600;">RTL</button>
-        <button class="toggle-icon-btn cart-toggle-btn position-relative" aria-label="Open Cart" onclick="document.querySelector('.hamburger-custom').click();">
-          <i class="bi bi-bag"></i>
-          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="font-size: 10px; display: none;">0</span>
-        </button>
-        <a href="login.html" class="toggle-icon-btn d-inline-flex" aria-label="Account Login">
-          <i class="bi bi-person"></i>
-        </a>
+      <div class="d-flex flex-column align-items-center gap-3 pt-4 border-top mt-auto mb-4 w-100">
+        <div class="d-flex justify-content-center gap-4 w-100">
+          <button class="toggle-icon-btn theme-toggle-btn" aria-label="Toggle Theme">
+            <i class="bi bi-moon-stars"></i>
+          </button>
+          <button class="toggle-icon-btn rtl-toggle-btn" style="font-size: 13px; font-weight: 600;">RTL</button>
+          <button class="toggle-icon-btn cart-toggle-btn position-relative" aria-label="Open Cart" onclick="document.querySelector('.hamburger-custom').click();">
+            <i class="bi bi-bag"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="font-size: 10px; display: none;">0</span>
+          </button>
+        </div>
+        <a href="services.html" class="btn btn-brand py-2 px-3 w-100 text-center mb-2" style="font-size: 14px; font-weight: 600; color: #ffffff;">Purchase</a>
+        <a href="register.html" class="btn btn-brand-outline py-2 px-3 w-100 text-center" style="font-size: 14px; font-weight: 600;">Sign Up</a>
       </div>
 
     </div>
@@ -178,38 +184,138 @@
   <main>
 
     <!-- Hero Section -->
-    <section class="section-padding overflow-hidden position-relative" style="background-color: var(--bg-soft); padding-top: 140px;">
-      <!-- Floating ingredient elements background -->
-      <div class="position-absolute top-20 start-10 floating-element d-none d-md-block opacity-25" style="z-index: 1;">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="var(--color-primary)" xmlns="http://www.w3.org/2000/svg">
-          <path d="M17 8C8 10 9 20 9 20C9 20 2 17 4 10C6 3 15 2 17 8Z" opacity="0.6"/>
-        </svg>
-      </div>
-      <div class="position-absolute bottom-20 end-20 floating-element-reverse d-none d-md-block opacity-25" style="z-index: 1;">
-        <svg width="60" height="60" viewBox="0 0 24 24" fill="var(--color-primary)" xmlns="http://www.w3.org/2000/svg">
-          <path d="M21 3C11.5 3 6.5 12 6.5 12C6.5 12 1 7.5 3.5 4C6.5 0.5 15.5 0.5 21 3Z" opacity="0.5"/>
-        </svg>
-      </div>
-
+    <section class="section-padding overflow-hidden position-relative" style="background-color: var(--bg-soft); padding-top: 140px; padding-bottom: 80px;">
       <div class="container position-relative" style="z-index: 2;">
         <div class="row align-items-center">
           <!-- Left side copy -->
           <div class="col-lg-6 hero-split-left text-center text-lg-start">
-            <span class="badge text-brand-primary bg-white border px-3 py-2 rounded-pill mb-4 shadow-sm mx-auto mx-lg-0" style="width: fit-content;">100% Organic & Cold Pressed</span>
-            <h1 class="font-display-large text-brand-primary mb-3">Fresh Energy,<br>Pressed Naturally</h1>
-            <p class="text-muted fs-5 mb-5 mx-auto mx-lg-0" style="max-width: 500px;">
-              Cold-pressed juices and superfood blends crafted for your everyday wellness. Pure health, locked in a bottle.
+            <div class="d-inline-flex align-items-center gap-2 px-3 py-2 bg-white border border-color rounded-pill shadow-sm mb-4 mx-auto mx-lg-0" style="width: fit-content;">
+              <span class="badge text-white bg-success rounded-pill px-2 py-1 tracking-wider" style="font-size: 10px; font-weight: 600;">NEW</span>
+              <span class="text-muted font-weight-600" style="font-size: 13px;">100% Organic, Cold-Pressed Daily</span>
+            </div>
+            <h1 class="font-display-large text-brand-primary mb-3">Live Raw Energy.<br><span class="text-gradient">Pressed to Order.</span></h1>
+            <p class="text-muted fs-5 mb-4 mx-auto mx-lg-0" style="max-width: 520px; line-height: 1.5;">
+              Experience the power of raw, unpasteurized cold-pressed elixirs. Crafted with active organic superfoods to revitalize your body and fuel your daily wellness.
             </p>
+            <div class="d-flex align-items-center justify-content-center justify-content-lg-start gap-4 mb-4" style="font-size: 14px;">
+              <span class="text-brand-primary"><i class="bi bi-shield-check text-success me-1"></i> Zero Pasteurization</span>
+              <span class="text-brand-primary"><i class="bi bi-flower1 text-success me-1"></i> 100% Fresh Farms</span>
+            </div>
             <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start align-items-center gap-3">
-              <a href="menu.html" class="btn btn-brand px-5 py-3 w-100 w-sm-auto" style="max-width: 260px;">Order Fresh Juice</a>
-              <a href="service-details.html" class="btn btn-brand-outline px-5 py-3 w-100 w-sm-auto" style="max-width: 260px;">Explore Programs</a>
+              <a href="menu.html" class="btn btn-brand px-5 py-3 w-100 w-sm-auto" style="max-width: 260px;">
+                Purchase Now <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+              <a href="service-details.html" class="btn btn-brand-outline px-5 py-3 w-100 w-sm-auto" style="max-width: 260px; backdrop-filter: blur(8px);">
+                Explore Programs
+              </a>
+            </div>
+            <!-- Trust and rating block -->
+            <div class="d-flex flex-column flex-sm-row align-items-center justify-content-center justify-content-lg-start gap-3 mt-4 pt-2">
+              <div class="avatar-group">
+                <img src="assets/images/team_elena.png" alt="Cleanse User Elena" class="avatar">
+                <img src="assets/images/team_julian.png" alt="Cleanse User Julian" class="avatar">
+                <img src="assets/images/lifestyle_wellness.png" alt="Cleanse User Sarah" class="avatar">
+              </div>
+              <div class="text-center text-sm-start">
+                <div class="text-warning" style="font-size: 14px;">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <strong class="text-brand-primary ms-1">4.9/5</strong>
+                </div>
+                <span class="text-muted d-block" style="font-size: 12px; font-weight: 500;">Rated by 12,000+ Happy Cleansers</span>
+              </div>
             </div>
           </div>
           <!-- Right side parallax bottle visual -->
-          <div class="col-lg-6 hero-split-right mt-5 mt-lg-0">
-            <div class="hero-background-shape"></div>
-            <div class="hero-juice-image-wrapper">
-              <img src="assets/images/green_detox_hero.png" alt="Verde Green Juice Bottle" class="hero-juice-image floating-element">
+          <div class="col-lg-6 hero-split-right mt-5 mt-lg-0 position-relative">
+            <div class="hero-background-shape" style="transform: scale(1.2);"></div>
+            <div class="hero-layered-wrap">
+              <!-- Centerpiece Green Juice Bottle -->
+              <div class="parallax-layer layer-bottle" data-depth="0.15">
+                <img src="assets/images/green_detox_clean.png" alt="Verde Green Juice Bottle" class="w-100">
+              </div>
+              <!-- Floating organic ingredients -->
+              <div class="parallax-layer layer-ingredient layer-mint-1" data-depth="0.35">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M50 10C25 25 15 55 50 90C85 55 75 25 50 10Z" fill="hsl(145, 63%, 42%)" fill-opacity="0.8"/>
+                  <path d="M50 10V90" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+                  <path d="M50 30C40 35 35 45 35 45" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+                  <path d="M50 50C60 55 65 65 65 65" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+                </svg>
+              </div>
+              <div class="parallax-layer layer-ingredient layer-cucumber-1" data-depth="0.5">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="50" cy="50" r="45" fill="hsl(140, 44%, 26%)"/>
+                  <circle cx="50" cy="50" r="38" fill="hsl(140, 44%, 55%)"/>
+                  <circle cx="50" cy="50" r="30" fill="hsl(140, 44%, 75%)" stroke="hsl(140, 44%, 26%)" stroke-width="2" stroke-dasharray="4 4"/>
+                </svg>
+              </div>
+              <div class="parallax-layer layer-ingredient layer-lemon-1" data-depth="0.4">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="50" cy="50" r="45" fill="hsl(43, 90%, 50%)"/>
+                  <circle cx="50" cy="50" r="40" fill="hsl(48, 95%, 65%)"/>
+                  <circle cx="50" cy="50" r="35" fill="hsl(48, 95%, 75%)" stroke="hsl(43, 90%, 50%)" stroke-width="2"/>
+                  <line x1="50" y1="15" x2="50" y2="85" stroke="hsl(43, 90%, 50%)" stroke-width="3"/>
+                  <line x1="15" y1="50" x2="85" y2="50" stroke="hsl(43, 90%, 50%)" stroke-width="3"/>
+                  <line x1="25" y1="25" x2="75" y2="75" stroke="hsl(43, 90%, 50%)" stroke-width="2"/>
+                  <line x1="25" y1="75" x2="75" y2="25" stroke="hsl(43, 90%, 50%)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="parallax-layer layer-ingredient layer-apple-1" data-depth="0.65">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M50 15C32 15 20 28 20 48C20 68 35 85 50 85C65 85 80 68 80 48C80 28 68 15 50 15Z" fill="hsl(140, 44%, 93%)" stroke="hsl(140, 44%, 26%)" stroke-width="4"/>
+                  <path d="M50 10C50 10 52 5 57 8C62 11 58 18 58 18" stroke="brown" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M55 5C55 5 62 8 62 15C62 22 55 20 55 20" fill="hsl(140, 44%, 26%)"/>
+                  <circle cx="40" cy="50" r="5" fill="#3E2723"/>
+                  <circle cx="60" cy="50" r="5" fill="#3E2723"/>
+                </svg>
+              </div>
+              <div class="parallax-layer layer-ingredient layer-spinach-1" data-depth="0.25">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M50 15C20 30 25 70 50 85C75 70 80 30 50 15Z" fill="hsl(140, 44%, 26%)" fill-opacity="0.95"/>
+                  <path d="M50 15V85" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Row (Values Grid) -->
+        <div class="row g-4 hero-values-grid justify-content-center">
+          <div class="col-md-4 reveal-on-scroll">
+            <div class="value-feature-card">
+              <div class="icon-wrap">
+                <i class="bi bi-lightning-charge"></i>
+              </div>
+              <div>
+                <h4>5x Active Enzymes</h4>
+                <p>Masticating extraction locks in maximum cellular nutrients and live enzymes.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 reveal-on-scroll" style="transition-delay: 0.1s;">
+            <div class="value-feature-card">
+              <div class="icon-wrap">
+                <i class="bi bi-recycle"></i>
+              </div>
+              <div>
+                <h4>Circular Glass Loop</h4>
+                <p>Return empty bottles for discount credits towards your next fresh order.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 reveal-on-scroll" style="transition-delay: 0.2s;">
+            <div class="value-feature-card">
+              <div class="icon-wrap">
+                <i class="bi bi-truck"></i>
+              </div>
+              <div>
+                <h4>Chilled Delivery by 7 AM</h4>
+                <p>Temperature-controlled cold vans deliver fresh juices right to your door.</p>
+              </div>
             </div>
           </div>
         </div>

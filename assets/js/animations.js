@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initGalleryFilters();
   initCountdownTimer();
   initReadingProgressBar();
+  initHeroParallax();
 });
 
 /* ==========================================================================
@@ -291,3 +292,42 @@ function initReadingProgressBar() {
   window.addEventListener('scroll', updateProgress);
   updateProgress();
 }
+
+/* ==========================================================================
+   9. Interactive Hero Parallax Mouse Move Effect
+   ========================================================================== */
+function initHeroParallax() {
+  const heroSection = document.querySelector('.hero-split-right');
+  const layers = document.querySelectorAll('.parallax-layer');
+  
+  if (!heroSection || layers.length === 0) return;
+  if (window.matchMedia('(hover: none)').matches) return;
+
+  heroSection.addEventListener('mousemove', (e) => {
+    const rect = heroSection.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+    
+    const centerX = rect.width / 2;
+    const centerY = rect.height / 2;
+    const normX = (x - centerX) / centerX;
+    const normY = (y - centerY) / centerY;
+    
+    layers.forEach(layer => {
+      const depth = parseFloat(layer.getAttribute('data-depth')) || 0;
+      const translateX = normX * 40 * depth;
+      const translateY = normY * 40 * depth;
+      
+      layer.style.setProperty('--parallax-x', `${translateX}px`);
+      layer.style.setProperty('--parallax-y', `${translateY}px`);
+    });
+  });
+  
+  heroSection.addEventListener('mouseleave', () => {
+    layers.forEach(layer => {
+      layer.style.setProperty('--parallax-x', '0px');
+      layer.style.setProperty('--parallax-y', '0px');
+    });
+  });
+}
+

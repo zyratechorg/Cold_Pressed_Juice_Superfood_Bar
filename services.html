@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Verde & Vita - Cold-Pressed Juice plans, subscriptions, and corporate catering.">
   <meta name="keywords" content="cold-pressed, subscription, corporate catering, wellness consult, juice bar">
-  <title>Verde & Vita | Our Wellness Services</title>
+  <title>Verde & Vita | Shop Wellness Offerings</title>
   
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
@@ -50,7 +50,7 @@
   <!-- Header Navbar -->
   <header>
   <nav class="navbar navbar-expand-xl navbar-custom">
-   <div class="container">
+   <div class="container-fluid px-4 px-md-5">
     <!-- Logo -->
     <a class="navbar-brand navbar-brand-custom" href="index.html">
      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -72,7 +72,7 @@
        </ul>
       </li>
       <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
-      <li class="nav-item"><a class="nav-link nav-link-custom active" href="services.html">Services</a></li>
+      <li class="nav-item"><a class="nav-link nav-link-custom active" href="services.html">Shop</a></li>
       <li class="nav-item"><a class="nav-link nav-link-custom" href="menu.html">Menu</a></li>
       <li class="nav-item"><a class="nav-link nav-link-custom" href="service-details.html">Programs</a></li>
       <li class="nav-item"><a class="nav-link nav-link-custom" href="blog.html">Blog</a></li>
@@ -97,10 +97,15 @@
       <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="font-size: 10px; display: none;">0</span>
      </button>
 
-     <!-- Profile Link -->
-     <a href="login.html" class="toggle-icon-btn d-none d-xl-inline-flex" aria-label="Account Login">
-      <i class="bi bi-person"></i>
-     </a>
+     <!-- Sign Up Secondary CTA -->
+          <a href="register.html" class="btn btn-brand-outline text-nowrap flex-shrink-0 py-2 px-3 ms-2 d-none d-xl-inline-flex align-items-center justify-content-center" style="font-size: 13px; font-weight: 600; border-radius: 50px; padding: 6px 16px !important; height: 38px; white-space: nowrap;">
+            Sign Up
+          </a>
+
+          <!-- Purchase Primary CTA -->
+          <a href="services.html" class="btn btn-brand text-nowrap flex-shrink-0 py-2 px-3 ms-2 d-none d-xl-inline-flex align-items-center justify-content-center" style="font-size: 13px; font-weight: 600; border-radius: 50px; padding: 6px 16px !important; height: 38px; color: #ffffff; white-space: nowrap;">
+            Purchase
+          </a>
 
      <!-- Hamburger Button (Mobile Only) -->
      <button class="hamburger-custom d-xl-none" aria-label="Toggle Navigation">
@@ -127,24 +132,25 @@
      </ul>
     </li>
     <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
-    <li class="nav-item"><a class="nav-link nav-link-custom active" href="services.html">Services</a></li>
+    <li class="nav-item"><a class="nav-link nav-link-custom active" href="services.html">Shop</a></li>
     <li class="nav-item"><a class="nav-link nav-link-custom" href="menu.html">Menu</a></li>
     <li class="nav-item"><a class="nav-link nav-link-custom" href="service-details.html">Programs</a></li>
     <li class="nav-item"><a class="nav-link nav-link-custom" href="blog.html">Blog</a></li>
     <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
    </ul>
-      <div class="d-flex justify-content-center gap-4 pt-4 border-top mt-auto mb-4">
-        <button class="toggle-icon-btn theme-toggle-btn" aria-label="Toggle Theme">
-          <i class="bi bi-moon-stars"></i>
-        </button>
-        <button class="toggle-icon-btn rtl-toggle-btn" style="font-size: 13px; font-weight: 600;">RTL</button>
-        <button class="toggle-icon-btn cart-toggle-btn position-relative" aria-label="Open Cart" onclick="document.querySelector('.hamburger-custom').click();">
-          <i class="bi bi-bag"></i>
-          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="font-size: 10px; display: none;">0</span>
-        </button>
-        <a href="login.html" class="toggle-icon-btn d-inline-flex" aria-label="Account Login">
-          <i class="bi bi-person"></i>
-        </a>
+      <div class="d-flex flex-column align-items-center gap-3 pt-4 border-top mt-auto mb-4 w-100">
+        <div class="d-flex justify-content-center gap-4 w-100">
+          <button class="toggle-icon-btn theme-toggle-btn" aria-label="Toggle Theme">
+            <i class="bi bi-moon-stars"></i>
+          </button>
+          <button class="toggle-icon-btn rtl-toggle-btn" style="font-size: 13px; font-weight: 600;">RTL</button>
+          <button class="toggle-icon-btn cart-toggle-btn position-relative" aria-label="Open Cart" onclick="document.querySelector('.hamburger-custom').click();">
+            <i class="bi bi-bag"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="font-size: 10px; display: none;">0</span>
+          </button>
+        </div>
+        <a href="services.html" class="btn btn-brand py-2 px-3 w-100 text-center mb-2" style="font-size: 14px; font-weight: 600; color: #ffffff;">Purchase</a>
+        <a href="register.html" class="btn btn-brand-outline py-2 px-3 w-100 text-center" style="font-size: 14px; font-weight: 600;">Sign Up</a>
       </div>
 
   </div>
@@ -173,10 +179,10 @@
     <!-- Page Header -->
     <section class="section-padding text-center position-relative" style="background-image: linear-gradient(rgba(15, 25, 18, 0.68), rgba(15, 25, 18, 0.68)), url('assets/images/services_hero_bg.png'); background-size: cover; background-position: center; background-repeat: no-repeat; padding-top: 140px; padding-bottom: 140px;">
       <div class="container position-relative" style="z-index: 2;">
-        <span class="badge text-brand-primary bg-white border px-3 py-2 rounded-pill mb-4 shadow-sm">Tailored Nutrition</span>
-        <h1 class="font-display-large text-white mb-3" style="text-shadow: 0 2px 10px rgba(0,0,0,0.3);">Wellness Offerings</h1>
-        <p class="text-white fs-5 mx-auto" style="max-width: 600px; opacity: 0.9; text-shadow: 0 2px 8px rgba(0,0,0,0.3);">
-          Explore our range of premium organic services, from home deliveries to customized corporate wellness planning.
+        <span class="badge text-brand-primary bg-white border px-3 py-2 rounded-pill mb-4 shadow-sm">Organic Store</span>
+        <h1 class="font-display-large text-white mb-3" style="text-shadow: 0 2px 10px rgba(0,0,0,0.3);">Shop & Offerings</h1>
+        <p class="text-white fs-5 mx-auto" style="max-width: 650px; opacity: 0.9; text-shadow: 0 2px 8px rgba(0,0,0,0.3);">
+          Order fresh cold-pressed cases, browse guided cleanse packages, or customize your recurring wellness subscriptions.
         </p>
       </div>
     </section>
@@ -260,6 +266,100 @@
       </div>
     </section>
 
+    <!-- Shop Catalog Section (New Section) -->
+    <section class="section-padding" style="background-color: var(--bg-soft); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container text-center">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-6 reveal-on-scroll">
+            <span class="badge text-brand-primary bg-white border px-3 py-2 rounded-pill mb-3 shadow-sm">Vita Shop</span>
+            <h2 class="h2-title text-brand-primary mb-3">Best Sellers & Fresh Bundles</h2>
+            <p class="text-muted">High-potency cold-pressed bundles packaged in clean glass vessels. Squeezed raw, delivered cold, and ready to nourish.</p>
+          </div>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Catalog Item 1: Green Detox Pack -->
+          <div class="col-md-6 col-lg-4 reveal-on-scroll">
+            <div class="glass-card text-start h-100 d-flex flex-column" data-product-name="Green Detox 6-Pack" data-product-price="48.00" data-product-img="assets/images/green_detox_clean.png">
+              <div class="juice-card-img-wrap" style="height: 280px; background-color: var(--bg-main);">
+                <span class="juice-card-badge" style="background-color: var(--color-primary); color: #ffffff;">Best Seller</span>
+                <img src="assets/images/green_detox_clean.png" alt="Green Detox 6-Pack" class="juice-card-img" style="object-fit: contain; padding: 15px;">
+              </div>
+              <h3 class="fs-4 mb-2 text-brand-primary juice-title">Green Detox 6-Pack</h3>
+              <p class="text-muted mb-3 ingredients-list" style="font-size: 14px; line-height: 1.4;">Six bottles of our signature nutrient-packed blend: Spinach, Kale, Celery, Green Apple, Ginger, Lemon.</p>
+              
+              <!-- Features -->
+              <div class="d-flex flex-column gap-2 mb-4 mt-auto" style="font-size: 13px;">
+                <span class="text-brand-primary"><i class="bi bi-check2 text-success me-2"></i> Cellular Alkalizer</span>
+                <span class="text-brand-primary"><i class="bi bi-check2 text-success me-2"></i> Low Fructose Formula</span>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fs-4 price text-brand-primary font-weight-600">$48.00</span>
+                <button class="btn btn-brand px-4 py-2 add-to-cart-btn" aria-label="Add Green Detox 6-Pack to cart">
+                  Add to Cart <i class="bi bi-bag-plus ms-1"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Catalog Item 2: Signature 3-Day Cleanse -->
+          <div class="col-md-6 col-lg-4 reveal-on-scroll" style="transition-delay: 0.1s;">
+            <div class="glass-card text-start h-100 d-flex flex-column" data-product-name="Signature 3-Day Cleanse" data-product-price="135.00" data-product-img="assets/images/veridia_green_juice.png">
+              <div class="juice-card-img-wrap" style="height: 280px; background-color: var(--bg-main);">
+                <span class="juice-card-badge bg-warning text-dark">Cell Reset</span>
+                <img src="assets/images/veridia_green_juice.png" alt="Signature 3-Day Cleanse" class="juice-card-img" style="object-fit: contain; padding: 15px;">
+              </div>
+              <h3 class="fs-4 mb-2 text-brand-primary juice-title">Signature 3-Day Cleanse</h3>
+              <p class="text-muted mb-3 ingredients-list" style="font-size: 14px; line-height: 1.4;">A complete 18-bottle raw system (6 juices per day) designed for deep cellular reset, digestion restoration, and natural energy updates.</p>
+              
+              <!-- Features -->
+              <div class="d-flex flex-column gap-2 mb-4 mt-auto" style="font-size: 13px;">
+                <span class="text-brand-primary"><i class="bi bi-check2 text-success me-2"></i> Hour-by-Hour Guide Included</span>
+                <span class="text-brand-primary"><i class="bi bi-check2 text-success me-2"></i> Free Insulated Cooler Box</span>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fs-4 price text-brand-primary font-weight-600">$135.00</span>
+                <button class="btn btn-brand px-4 py-2 add-to-cart-btn" aria-label="Add 3-Day Cleanse to cart">
+                  Add to Cart <i class="bi bi-bag-plus ms-1"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Catalog Item 3: Immune Booster Box -->
+          <div class="col-md-6 col-lg-4 reveal-on-scroll" style="transition-delay: 0.2s;">
+            <div class="glass-card text-start h-100 d-flex flex-column" data-product-name="Immune Booster 12-Shot Case" data-product-price="36.00" data-product-img="assets/images/immunity_blend.png">
+              <div class="juice-card-img-wrap" style="height: 280px; background-color: var(--bg-main);">
+                <span class="juice-card-badge bg-danger">Defense</span>
+                <img src="assets/images/immunity_blend.png" alt="Immune Booster 12-Shot Case" class="juice-card-img" style="object-fit: contain; padding: 15px;">
+              </div>
+              <h3 class="fs-4 mb-2 text-brand-primary juice-title">Immune Booster 12-Shot Case</h3>
+              <p class="text-muted mb-3 ingredients-list" style="font-size: 14px; line-height: 1.4;">Twelve high-potency 2oz wellness elixirs: Ginger, Turmeric, Lemon, Black Pepper, and Raw Honey. Instant cellular defense booster.</p>
+              
+              <!-- Features -->
+              <div class="d-flex flex-column gap-2 mb-4 mt-auto" style="font-size: 13px;">
+                <span class="text-brand-primary"><i class="bi bi-check2 text-success me-2"></i> Organic Ginger & Turmeric</span>
+                <span class="text-brand-primary"><i class="bi bi-check2 text-success me-2"></i> High Bioavailability Formula</span>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fs-4 price text-brand-primary font-weight-600">$36.00</span>
+                <button class="btn btn-brand px-4 py-2 add-to-cart-btn" aria-label="Add 12-Shot Case to cart">
+                  Add to Cart <i class="bi bi-bag-plus ms-1"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-5 text-center reveal-on-scroll">
+          <a href="menu.html" class="btn btn-brand-outline py-3 px-5">View Full Single Juices & Bowls Menu</a>
+        </div>
+      </div>
+    </section>
+
     <!-- Section 1: The Freshness Cycle (How It Works) -->
     <section class="section-padding bg-soft-section" id="freshness-cycle">
       <div class="container">
@@ -281,7 +381,7 @@
                   <i class="bi bi-sliders2"></i>
                 </div>
               </div>
-              <h4 class="fs-4 text-brand-primary mb-2 fw-semibold">Customize Your Plan</h4>
+              <h4 class="fs-4 text-brand-primary mb-2">Customize Your Plan</h4>
               <p class="text-muted small mb-0">
                 Select your wellness targets, flavor preferences, and delivery days. Modify or pause your schedule anytime with a single click in your account portal.
               </p>
@@ -297,7 +397,7 @@
                   <i class="bi bi-snow"></i>
                 </div>
               </div>
-              <h4 class="fs-4 text-brand-primary mb-2 fw-semibold">Pressed at 4:00 AM</h4>
+              <h4 class="fs-4 text-brand-primary mb-2">Pressed at 4:00 AM</h4>
               <p class="text-muted small mb-0">
                 Our custom slow-press hydraulic extractors squeeze organic greens under high pressure without heat. This prevents oxidation and locks in 100% active enzymes.
               </p>
@@ -313,7 +413,7 @@
                   <i class="bi bi-send-check"></i>
                 </div>
               </div>
-              <h4 class="fs-4 text-brand-primary mb-2 fw-semibold">Chilled Morning Drop</h4>
+              <h4 class="fs-4 text-brand-primary mb-2">Chilled Morning Drop</h4>
               <p class="text-muted small mb-0">
                 Juices are packed into temperature-controlled reusable glass boxes and dropped at your doorstep by 7:00 AM. Return empty bottles on your next delivery for a circular loop.
               </p>

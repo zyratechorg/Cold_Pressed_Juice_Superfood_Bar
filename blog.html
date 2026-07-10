@@ -26,7 +26,7 @@
   <!-- Header Navbar -->
   <header>
   <nav class="navbar navbar-expand-xl navbar-custom">
-   <div class="container">
+   <div class="container-fluid px-4 px-md-5">
     <!-- Logo -->
     <a class="navbar-brand navbar-brand-custom" href="index.html">
      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -48,7 +48,7 @@
        </ul>
       </li>
       <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
-      <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Services</a></li>
+      <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Shop</a></li>
       <li class="nav-item"><a class="nav-link nav-link-custom" href="menu.html">Menu</a></li>
       <li class="nav-item"><a class="nav-link nav-link-custom" href="service-details.html">Programs</a></li>
       <li class="nav-item"><a class="nav-link nav-link-custom active" href="blog.html">Blog</a></li>
@@ -73,10 +73,15 @@
       <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="font-size: 10px; display: none;">0</span>
      </button>
 
-     <!-- Profile Link -->
-     <a href="login.html" class="toggle-icon-btn d-none d-xl-inline-flex" aria-label="Account Login">
-      <i class="bi bi-person"></i>
-     </a>
+     <!-- Sign Up Secondary CTA -->
+          <a href="register.html" class="btn btn-brand-outline text-nowrap flex-shrink-0 py-2 px-3 ms-2 d-none d-xl-inline-flex align-items-center justify-content-center" style="font-size: 13px; font-weight: 600; border-radius: 50px; padding: 6px 16px !important; height: 38px; white-space: nowrap;">
+            Sign Up
+          </a>
+
+          <!-- Purchase Primary CTA -->
+          <a href="services.html" class="btn btn-brand text-nowrap flex-shrink-0 py-2 px-3 ms-2 d-none d-xl-inline-flex align-items-center justify-content-center" style="font-size: 13px; font-weight: 600; border-radius: 50px; padding: 6px 16px !important; height: 38px; color: #ffffff; white-space: nowrap;">
+            Purchase
+          </a>
 
      <!-- Hamburger Button (Mobile Only) -->
      <button class="hamburger-custom d-xl-none" aria-label="Toggle Navigation">
@@ -103,24 +108,25 @@
      </ul>
     </li>
     <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
-    <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Services</a></li>
+    <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Shop</a></li>
     <li class="nav-item"><a class="nav-link nav-link-custom" href="menu.html">Menu</a></li>
     <li class="nav-item"><a class="nav-link nav-link-custom" href="service-details.html">Programs</a></li>
     <li class="nav-item"><a class="nav-link nav-link-custom active" href="blog.html">Blog</a></li>
     <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
    </ul>
-      <div class="d-flex justify-content-center gap-4 pt-4 border-top mt-auto mb-4">
-        <button class="toggle-icon-btn theme-toggle-btn" aria-label="Toggle Theme">
-          <i class="bi bi-moon-stars"></i>
-        </button>
-        <button class="toggle-icon-btn rtl-toggle-btn" style="font-size: 13px; font-weight: 600;">RTL</button>
-        <button class="toggle-icon-btn cart-toggle-btn position-relative" aria-label="Open Cart" onclick="document.querySelector('.hamburger-custom').click();">
-          <i class="bi bi-bag"></i>
-          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="font-size: 10px; display: none;">0</span>
-        </button>
-        <a href="login.html" class="toggle-icon-btn d-inline-flex" aria-label="Account Login">
-          <i class="bi bi-person"></i>
-        </a>
+      <div class="d-flex flex-column align-items-center gap-3 pt-4 border-top mt-auto mb-4 w-100">
+        <div class="d-flex justify-content-center gap-4 w-100">
+          <button class="toggle-icon-btn theme-toggle-btn" aria-label="Toggle Theme">
+            <i class="bi bi-moon-stars"></i>
+          </button>
+          <button class="toggle-icon-btn rtl-toggle-btn" style="font-size: 13px; font-weight: 600;">RTL</button>
+          <button class="toggle-icon-btn cart-toggle-btn position-relative" aria-label="Open Cart" onclick="document.querySelector('.hamburger-custom').click();">
+            <i class="bi bi-bag"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="font-size: 10px; display: none;">0</span>
+          </button>
+        </div>
+        <a href="services.html" class="btn btn-brand py-2 px-3 w-100 text-center mb-2" style="font-size: 14px; font-weight: 600; color: #ffffff;">Purchase</a>
+        <a href="register.html" class="btn btn-brand-outline py-2 px-3 w-100 text-center" style="font-size: 14px; font-weight: 600;">Sign Up</a>
       </div>
 
   </div>
